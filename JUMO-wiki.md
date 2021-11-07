@@ -18,14 +18,17 @@
 
 
 
-![스크린샷 2021-11-07 오후 9 15 33](https://user-images.githubusercontent.com/58928739/140644531-ddebd026-cd9a-41f7-8e22-74947a3c4d10.png)
-
+<img src="https://user-images.githubusercontent.com/58928739/140644531-ddebd026-cd9a-41f7-8e22-74947a3c4d10.png" width="50%" height="50%"/><br/>
 **이동 평균 수렴/발산 (Moving Average Convergence/Divergence, MACD)** 크로스 오버 : 이동 평균 수렴/발산의 줄임말인 MACD는 주가의 기술적 분석에 사용되는 거래 지표 중 한가지입니다. MACD 지표가 신호선을 교차하면 이는 주가의 모멘텀을 받으며 변화할 것임을 의미합니다. 예를 들어 MACD 지표가 신호선보다 크면 이는 강세 크로스 오버로 간주되어 매수하기 좋은 시점을 나타내며, MACD 지표가 신호선보다 작으면 약세 크로스 오버로 간주되어 매도하기에 좋은 시점을 나타냅니다.
 
 >매수 신호: 이동 평균 수림/발산 > 신호선
 >
 >매도 신호: 이동 평균 수렴/발산 < 신호선
 
-![스크린샷 2021-11-07 오후 9 15 40](https://user-images.githubusercontent.com/58928739/140644533-0d2c365d-b20a-4268-bc11-25314ed42267.png)
-
+<img src="https://user-images.githubusercontent.com/58928739/140644533-0d2c365d-b20a-4268-bc11-25314ed42267.png" width="50%" height="50%"/><br/>
 ## 2. 프로젝트 ERD와 엔티티 다이어그램
+
+1. ERD<br/>
+<img src="https://user-images.githubusercontent.com/58928739/140644685-3d177186-9cbc-46bd-8e53-06ef2f0c9d07.png" width="50%" height="50%"/><br/>
+2. 엔티티 다이어그램<br/>
+<img src="https://user-images.githubusercontent.com/58928739/140644693-3744c2f2-fc07-4624-9a05-48035fbf0dba.png" width="50%" height="50%"/><br/>
