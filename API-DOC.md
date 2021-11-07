@@ -59,3 +59,28 @@ res body
 ```
 
 ## 주식 예측 & 차트
+### 유저 정보 조회
+GET /api/chartlist
+```json
+res body
+{
+	"chartlist":[
+		{
+                    "name": "String",
+                    "code": "String"
+                },
+		    ...
+	]
+}
+
+example
+{
+        "chartlist": [
+                {
+                    "code": "000020.KS",
+                    "stockName": "동화약품"
+                }, 
+                    ...
+        ]
+}
+```
