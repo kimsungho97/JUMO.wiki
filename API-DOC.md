@@ -139,9 +139,9 @@ res
 			"date": "0000-00-00",
 			"stockName": "String",
 			"stockCode": "String",
-			"amount" : Number,
+			"amount" : "Number",
 			"type": "String",
-			"total": Number
+			"total": "Number"
 		],
 		...
 	}
