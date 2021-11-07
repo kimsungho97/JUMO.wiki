@@ -75,6 +75,14 @@ res
 	}
 }
 ```
+### 유저 자산 초기화
+POST /api/resetUser<br/>
+요청 http 바디 비어도 된다.
+```json
+req body
+{	
+}
+```
 ### 유저 모든 종목 종목 별 투자 정보
 - 종목명: "name"
 - 평가손익 : "valuation loss"
