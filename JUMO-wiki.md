@@ -29,6 +29,6 @@
 ## 2. 프로젝트 ERD와 엔티티 다이어그램
 
 1. ERD<br/>
-<img src="https://user-images.githubusercontent.com/58928739/140644685-3d177186-9cbc-46bd-8e53-06ef2f0c9d07.png" width="50%" height="50%"/><br/>
+<img src="https://user-images.githubusercontent.com/58928739/140644685-3d177186-9cbc-46bd-8e53-06ef2f0c9d07.png" width="60%" height="60%"/><br/>
 2. 엔티티 다이어그램<br/>
-<img src="https://user-images.githubusercontent.com/58928739/140644693-3744c2f2-fc07-4624-9a05-48035fbf0dba.png" width="50%" height="50%"/><br/>
+<img src="https://user-images.githubusercontent.com/58928739/140644693-3744c2f2-fc07-4624-9a05-48035fbf0dba.png" width="60%" height="60%"/><br/>
