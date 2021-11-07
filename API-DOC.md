@@ -83,6 +83,18 @@ req body
 {	
 }
 ```
+### 유저 총 자산 정보
+GET /api/totalasset
+요청 http 바디 비어도 된다.
+```json
+req body
+{
+    "userId": "c", 
+    "valuationLoss": "0", #손익
+    "valuationLossRate": "0.0", #손익률 
+    "valuationAmount": "10800" #평가금액
+}
+```
 ### 유저 모든 종목 종목 별 투자 정보
 - 종목명: "name"
 - 평가손익 : "valuation loss"
