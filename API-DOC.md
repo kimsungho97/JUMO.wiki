@@ -161,7 +161,7 @@ POST api/trade
 req body
 req
 {
-	"type":"buy"|"sell",
+	"type":"buy|sell",
 	"stockName": "String",
 	"stockCode": "String",
 	"amount" : "Number"
