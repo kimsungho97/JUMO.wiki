@@ -101,5 +101,33 @@ res body
 		]
 }
 ```
+### 유저 모든 종목 종목 별 투자 정보
+- 종목명: "name"
+- 평가손익 : "valuation loss"
+- 수익률: "yield"
+- 잔고수량: "remaining amount"
+- 평가금액: "valuation amount"
+- 평균매입가: "average purchase price"
+- 현재가: "current price"
+GET /api/chart?stockname=~
+```json
+[year,month,day,o,h,l,c,adjust]
+res body
+{
+	"data" : 
+	[
+		{
+			"name" : "NAVER",
+			"valuationLoss" : 0.0,
+			"yield" : 0.0,
+			"remainingAmount" : 2,
+			"valuationAmount" : 825000,
+			"averagePurchasePrice" : 412500,
+			"currentPrice" : 412500
+		},
+                ...
+	]
+}
+```
 
 
