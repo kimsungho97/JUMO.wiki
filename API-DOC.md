@@ -154,4 +154,22 @@ req body
     "price": 408500
 }
 ```
+## 모의투자 매수 매도 주문
+### 주식 매수 매도
+POST api/trade
+```json
+req body
+req
+{
+	"type":"buy"|"sell",
+	"stockName": "String",
+	"stockCode": "String",
+	"amount" : "Number"
+}
 
+res
+{
+	"result": "true|false",
+	"msg": "String"
+}
+```
