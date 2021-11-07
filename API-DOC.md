@@ -149,9 +149,20 @@ res body
 ### 현재 실시간 주가 가져오기
 GET api/stockprice?stockId={종목 코드}
 ```json
-req body
+res body
 {
     "price": 408500
+}
+```
+### 종목 추세 확인 및 추천결과
+GET api/stockprice?stockId={종목 코드}
+```json
+res body
+{
+    "data": [
+        "SELL", #long term
+        "BUY" #short term
+    ]
 }
 ```
 ## 모의투자 매수 매도 주문
