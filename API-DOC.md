@@ -130,7 +130,7 @@ example
 }
 ```
 ### 특정 종목 리스트 (쿼리파라미터로 종목이름)
-GET /api/chart?stockname=~
+GET /api/chart?stockname={종목이름}
 ```json
 [year,month,day,o,h,l,c,adjust]
 res body
@@ -144,6 +144,14 @@ res body
                 [2017, 1, 9, 3060, 3060, 3040, 3050, 1015],
 	        ...
 		]
+}
+```
+### 현재 실시간 주가 가져오기
+GET api/stockprice?stockId={종목 코드}
+```json
+req body
+{
+    "price": 408500
 }
 ```
 
