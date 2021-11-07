@@ -129,5 +129,22 @@ res body
 	]
 }
 ```
-
+### 주문내역 조회
+GET /api/history
+```json
+res
+{
+	"data":	{
+		[
+			"date": "0000-00-00",
+			"stockName": "String",
+			"stockCode": "String",
+			"amount" : Number,
+			"type": "String",
+			"total": Number
+		],
+		...
+	}
+}
+```
 
